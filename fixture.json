@@ -1,0 +1,12 @@
+{
+  "rows": [
+    ["Issuer", "ALPHA", "ALPHA", "ALPHA POWER", true, 100, 105],
+    ["Period", "Q2", "Q2", "Q2", true, 105, 110],
+    ["Revenue", "120", "120", "120", true, 110, 115],
+    ["Currency", "INR", "INR", "INR", false, 115, 120],
+    ["Citation", "p.14", "p.12", "p.14", false, 120, 125],
+    ["Missing metric", "Abstain", "Abstain", "Abstain", true, 125, 130],
+    ["Scale", "crore", "crore", "crore", false, 130, 135],
+    ["Year", "2026", "2026", "2026", false, 135, 140]
+  ]
+}
